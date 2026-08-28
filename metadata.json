@@ -1,0 +1,6 @@
+{
+  "name": "Krirk Online Mobile",
+  "description": "Mobile companion app and student portal for Krirk University online learning announcement (Term 1/2569 Block 2)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
